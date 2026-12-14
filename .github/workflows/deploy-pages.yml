@@ -25,7 +25,7 @@ jobs:
         with:
           node-version: 22
       - name: Pakketten installeren
-        run: npm install
+        run: npm install --legacy-peer-deps
       - name: Statische website bouwen
         run: npm run build
       - name: Klaarzetten voor Pages

@@ -57,7 +57,7 @@ Als je de broncode (`src/`, `package.json`, `.github/workflows/deploy-pages.yml`
 Wil je later teksten of vragen aanpassen en de map `docs/` opnieuw aanmaken?
 
 ```bash
-npm install
+npm install --legacy-peer-deps
 npm run build:pages
 ```
 
