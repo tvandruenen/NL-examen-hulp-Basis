@@ -23,10 +23,9 @@ jobs:
       - name: Node.js instellen
         uses: actions/setup-node@v4
         with:
-          node-version: 20
-          cache: npm
+          node-version: 22
       - name: Pakketten installeren
-        run: npm ci
+        run: npm install
       - name: Statische website bouwen
         run: npm run build
       - name: Klaarzetten voor Pages
